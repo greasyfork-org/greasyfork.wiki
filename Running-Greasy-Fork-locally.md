@@ -311,6 +311,52 @@ Devise.setup do |config|
 end
 ```
 
+## Forum
+Greasy Fork runs [Vanilla](http://vanillaforums.org/) 2.1 as its forum software. Setting this up is optional to running the rest of the site, but certain portions of the site that plug into the forum expect the tables to be there. Your options are to install Vanilla normally (into the same DB schema as the rest) and have it all working, or running this SQL to just get by:
+
+```sql
+CREATE TABLE `GDN_Discussion` (
+  `DiscussionID` int(11) NOT NULL AUTO_INCREMENT,
+  `Type` varchar(10) COLLATE utf8_unicode_ci DEFAULT NULL,
+  `ForeignID` varchar(32) COLLATE utf8_unicode_ci DEFAULT NULL,
+  `CategoryID` int(11) NOT NULL,
+  `InsertUserID` int(11) NOT NULL,
+  `UpdateUserID` int(11) DEFAULT NULL,
+  `FirstCommentID` int(11) DEFAULT NULL,
+  `LastCommentID` int(11) DEFAULT NULL,
+  `Name` varchar(100) COLLATE utf8_unicode_ci NOT NULL,
+  `Body` text COLLATE utf8_unicode_ci NOT NULL,
+  `Format` varchar(20) COLLATE utf8_unicode_ci DEFAULT NULL,
+  `Tags` varchar(255) COLLATE utf8_unicode_ci DEFAULT NULL,
+  `CountComments` int(11) NOT NULL DEFAULT '0',
+  `CountBookmarks` int(11) DEFAULT NULL,
+  `CountViews` int(11) NOT NULL DEFAULT '1',
+  `Closed` tinyint(4) NOT NULL DEFAULT '0',
+  `Announce` tinyint(4) NOT NULL DEFAULT '0',
+  `Sink` tinyint(4) NOT NULL DEFAULT '0',
+  `DateInserted` datetime NOT NULL,
+  `DateUpdated` datetime DEFAULT NULL,
+  `InsertIPAddress` varchar(39) COLLATE utf8_unicode_ci DEFAULT NULL,
+  `UpdateIPAddress` varchar(39) COLLATE utf8_unicode_ci DEFAULT NULL,
+  `DateLastComment` datetime DEFAULT NULL,
+  `LastCommentUserID` int(11) DEFAULT NULL,
+  `Score` float DEFAULT NULL,
+  `Attributes` text COLLATE utf8_unicode_ci,
+  `RegardingID` int(11) DEFAULT NULL
+  PRIMARY KEY (`DiscussionID`),
+  KEY `IX_Discussion_Type` (`Type`),
+  KEY `IX_Discussion_ForeignID` (`ForeignID`),
+  KEY `FK_Discussion_CategoryID` (`CategoryID`),
+  KEY `FK_Discussion_InsertUserID` (`InsertUserID`),
+  KEY `IX_Discussion_DateLastComment` (`DateLastComment`),
+  KEY `IX_Discussion_RegardingID` (`RegardingID`),
+  KEY `IX_Discussion_DateInserted` (`DateInserted`),
+  KEY `IX_Discussion_CategoryPages` (`CategoryID`,`DateLastComment`),
+  FULLTEXT KEY `TX_Discussion` (`Name`,`Body`)
+) ENGINE=MyISAM DEFAULT CHARSET=utf8 COLLATE=utf8_unicode_ci
+```
+
+
 ## Fire it up
 * `rake db:migrate` - create schema
 * `rake ts:config` - configure Sphinx

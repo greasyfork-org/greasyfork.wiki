@@ -23,15 +23,14 @@ A short introdcution on the translator can be found in the [Transifex support po
 The [glossary](https://www.transifex.com/projects/p/greasy-fork/glossary) of the project is for phrases or words that have different translations in a language. Add those words to the glossary to keep the translation on Greasy Fork consistent. All words with a glossary entry are highlighted in the original language and the translation is provided to you.
 
 # FAQ
-### I want to translate more than one language, but only can join one team?
+#### I want to translate more than one language, but only can join one team?
 It is not possible to create a join request for more than one team. So if you want to translate more than one languages, contact Jason so he can invite you to the other teams.
 
-### What are the roles and what are they allowed to do?
+#### What are the roles and what are they allowed to do?
 An overview on the roles and their permissions can be found in the [transifex FAQ](http://docs.transifex.com/faq/#transifexs-roles).
 
-### Are there shortcuts for the translation editor?
+#### Are there shortcuts for the translation editor?
 Yes there are. All can be found when clicking on the gear in the editor view, but the most important are listed here:
-
 * TAB - Save translation and go to next string
 * Shift + TAB -  Save translation and go to previous string
 * Ctrl(or Alt) + Down - Go to next string (without saving)

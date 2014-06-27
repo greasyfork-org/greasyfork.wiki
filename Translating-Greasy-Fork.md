@@ -29,6 +29,12 @@ The [glossary](https://www.transifex.com/projects/p/greasy-fork/glossary) of the
 ## Making the changes on Greasy Fork
 Translations should be made live on Greasy Fork within a few days. New translations must reach a minimum level before being put live. If your changes aren't being made live, file a GitHub issue or e-mail jason.barnabe@gmail.com.
 
+## Translations outside of Greasy Fork
+Greasy Fork uses libraries for certain things that have their own translation projects. You may wish to contribute to these projects as well, if translations are missing in them:
+* [rails-i18n](https://github.com/svenfuchs/rails-i18n) - general translations for the framework Greasy Fork runs on
+* [devise-i18n](https://github.com/tigrish/devise-i18n) and [devise-i18n-views](https://github.com/mcasimir/devise-i18n-views) - translations for things dealing with users (login, registration, etc.)
+* [will-paginate-i18n](https://github.com/tigrish/will-paginate-i18n) - translations for pagination (1/2/3/next/previous links)
+
 ## FAQ
 ### How do I translate more than one language?
 Transifex doesn't let you create a join request for more than one team. If you want to translate more than one language, file a GitHub issue or contact jason.barnabe@gmail.com with your request.

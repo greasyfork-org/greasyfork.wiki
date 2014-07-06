@@ -2,6 +2,10 @@ Greasy Fork lets user choose the language they want to browse the site in. The t
 
 Note that the translations are for the Greasy Fork site itself and not for the individual scripts on the site. Currently there is no way to translate script content.
 
+This is the current status of translations:
+
+![](http://www.transifex.net/projects/p/greasy-fork/resource/enyml-19/chart/image_png)
+
 ## Sign up
 To help translate Greasy Fork, you need to create an account on Transifex. Visit the [registration page](https://www.transifex.com/signup/contributor/) and follow the steps there to register.
 

@@ -54,6 +54,15 @@ development:
 Greasyfork::Application.config.secret_key_base = '' # XXX run 'rake secret' and put that value here
 ```
 
+**config/initializers/detect_language.rb**
+
+This is only necessary for the language detection feature when posting scripts.
+```ruby
+DetectLanguage.configure do |config|
+  config.api_key = "" # get a free API key at http://detectlanguage.com/
+end
+```
+
 **config/initializers/devise.rb**
 ```ruby
 # Use this hook to configure devise mailer, warden hooks and so forth.

@@ -52,3 +52,7 @@ Shortcuts are listed when clicking on the gear in the editor view, but the most 
 * Shift + TAB -  Save translation and go to previous string
 * Ctrl(or Alt) + Down - Go to next string (without saving)
 * Ctrl(or Alt) + Up - Go to previous string (without saving)
+
+### How does reviewing translations work?
+
+If you are the first translator for a language, you are able to review translations. All translations, reviewed or not, are included on Greasy Fork. Because reviewing a translation makes it so that other users cannot change the translation, we ask that you not review them. If someone has a reviewed a translation you would like to change, contact a Team Manager to unreview it..

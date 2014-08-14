@@ -27,7 +27,7 @@ From the Greasy Fork directory:
 
 Start MySQL, log in as root, and run:
 ```sql
-CREATE USER ‘yourmysqlusername’@'localhost' IDENTIFIED BY ‘yourmysqluserpassword’;
+CREATE USER 'yourmysqlusername'@'localhost' IDENTIFIED BY 'yourmysqluserpassword';
 CREATE SCHEMA greasyfork;
 GRANT ALL ON greasyfork.* TO 'yourmysqlusername'@'localhost';
 ```

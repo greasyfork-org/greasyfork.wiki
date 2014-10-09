@@ -1,6 +1,6 @@
 Greasy Fork lets user choose the language they want to browse the site in. The translations are provided by the community. This guide shows you how to contribute translations to Greasy Fork using the [Transifex](https://www.transifex.com) translation editor.
 
-Note that the translations are for the Greasy Fork site itself and not for the individual scripts on the site. Currently there is no way to translate script content.
+Note that the translations are for the Greasy Fork site itself and not for the individual scripts on the site. Translations of script content can only be done by the script's author.
 
 This is the current status of translations:
 

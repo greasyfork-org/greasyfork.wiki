@@ -48,3 +48,5 @@ Greasy Fork uses [Vanilla](http://vanillaforums.org/) as its forum. While Vanill
 **Markdown upgrade** - https://github.com/vanilla/vanilla/pull/2138
 
 **applications/vanilla/models/class.discussionmodel.php** - add BeforeGetByUser event - https://github.com/vanilla/vanilla/pull/2195
+
+**plugins/FileUpload/js/fileupload.js** - fix deleting of attachments - https://github.com/vanilla/addons/pull/139

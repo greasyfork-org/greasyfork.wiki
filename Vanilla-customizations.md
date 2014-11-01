@@ -45,7 +45,7 @@ Greasy Fork uses [Vanilla](http://vanillaforums.org/) as its forum. While Vanill
 
 **applications/vanilla/views/discussion/helper_functions.php** - fix "Sign In or Register to comment." links on discussions - https://github.com/vanilla/vanilla/pull/2092/files
 
-**Markdown upgrade** - https://github.com/vanilla/vanilla/pull/2138
+**Markdown upgrade** - https://github.com/vanilla/vanilla/pull/2203
 
 **applications/vanilla/models/class.discussionmodel.php** - add BeforeGetByUser event - https://github.com/vanilla/vanilla/pull/2195
 

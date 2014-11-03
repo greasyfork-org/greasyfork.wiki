@@ -2,25 +2,6 @@ Greasy Fork uses [Vanilla](http://vanillaforums.org/) as its forum. While Vanill
 
 **library/core/class.controller.php** - modified so that request parameters are retained when the user goes through the sign in page - https://github.com/vanilla/vanilla/pull/2220
 
-**library/core/class.theme.php** - modified so that both the logo and site name is output in page headers:
-```php
-   /**
-    * Renders the banner logo, or just the banner title if the logo is not defined.
-    */
-   public static function Logo() {
-      $Logo = C('Garden.Logo');
-      if ($Logo) {
-         $Logo = ltrim($Logo, '/');
-         // Fix the logo path.
-         if (StringBeginsWith($Logo, 'uploads/'))
-            $Logo = substr($Logo, strlen('uploads/'));
-      }
-      $Title = C('Garden.Title', 'Title');
-      #echo $Logo ? Img(Gdn_Upload::Url($Logo), array('alt' => $Title)) : $Title;
-      echo $Logo ? (Img(Gdn_Upload::Url($Logo), array('alt' => $Title)) . $Title) : $Title;
-   }
-```
-
 **applications/vanilla/controllers/class.postcontroller.php** - modified to support users choosing their post format. This adds once change that [this commit](https://github.com/vanilla/vanilla/commit/75fd4dd9941298efbfee305188337183aa170371#diff-6efe3c9a9ea0ea6ffab6d52f4cede153R574) apparently missed in 2.1, and [one](https://github.com/vanilla/vanilla/commit/36a203d707929acf8878224fb4796640b072e6ca) that should be unnecessary in 2.1.
 ```php
 --- applications/vanilla/controllers/class.postcontroller.php.orig	2014-09-14 21:39:28.401778948 -0500

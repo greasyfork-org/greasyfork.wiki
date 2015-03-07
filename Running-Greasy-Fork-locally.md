@@ -321,6 +321,24 @@ Devise.setup do |config|
   # so you need to do it manually. For the users scope, it would be:
   # config.omniauth_path_prefix = '/my_engine/users/auth'
 end
+
+```
+**config/initializers/omniauth.rb**
+
+This is only necessary for external sign-in providers. This is a sample that includes only BrowserID.
+```ruby
+require 'omniauth'
+
+Rails.application.config.middleware.use OmniAuth::Builder do
+        # failure_path: https://github.com/intridea/omniauth-browserid/issues/2#issuecomment-16500464
+        provider :browser_id, :failure_path => '/auth/failure2'
+end
+Rails.application.config.available_auths = {
+        'browser_id' => 'Persona'
+}
+OmniAuth.config.on_failure = Proc.new { |env|
+  OmniAuth::FailureEndpoint.new(env).redirect_to_failure
+}
 ```
 
 ## Forum

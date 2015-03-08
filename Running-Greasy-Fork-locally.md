@@ -31,6 +31,8 @@ Start MySQL, log in as root, and run:
 CREATE USER 'yourmysqlusername'@'localhost' IDENTIFIED BY 'yourmysqluserpassword';
 CREATE SCHEMA greasyfork;
 GRANT ALL ON greasyfork.* TO 'yourmysqlusername'@'localhost';
+CREATE SCHEMA greasyforktest;
+GRANT ALL ON greasyforktest.* TO 'yourmysqlusername'@'localhost';
 ```
 
 Now run `mysql -uyourmysqlusername -p greasyfork < db/structure.sql`.
@@ -44,6 +46,16 @@ Files with passwords and such.
 development:
   adapter: mysql2
   database: greasyfork
+  username: yourmysqlusername
+  password: yourmysqlpassword
+  host: 127.0.0.1
+  port: '3306'
+  encoding: utf8mb4
+  collation: utf8mb4_unicode_ci
+
+test:
+  adapter: mysql2
+  database: greasyforktest
   username: yourmysqlusername
   password: yourmysqlpassword
   host: 127.0.0.1

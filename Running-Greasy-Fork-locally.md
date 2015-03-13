@@ -4,7 +4,7 @@ Currently, there is no extract of the data (users, scripts) from greasyfork.org 
 
 ## Prerequisites
 
-* [Ruby](https://www.ruby-lang.org/en/) - 2.0.0 (suggested to be installed within [rvm](https://rvm.io/) - 1.25.18)
+* [Ruby](https://www.ruby-lang.org/en/) - 2.1.3 (suggested to be installed within [rvm](https://rvm.io/) - 1.25.18)
 * [MySQL](http://www.mysql.com/), including development packages (libmysqlclient-dev) - 5.6.16
 * [Sphinx](http://sphinxsearch.com/) - 2.2.7
 * Java - only needed to run precompilation of static files
@@ -64,30 +64,19 @@ test:
   collation: utf8mb4_unicode_ci
 ```
 
-**config/initializers/secret_token.rb**
-```ruby
-Greasyfork::Application.config.secret_key_base = '' # XXX run 'rake secret' and put that value here
-```
+**config/secrets.yml**
+```yml
+development:
+  secret_key_base:  # run rake secret
+  devise_secret_key: # also rake secret, but different value than above
+  detect_language_api_key:  # optional, for language detection on script update. get a free API key at http://detectlanguage.com/
 
-**config/initializers/detect_language.rb**
-
-This is only necessary for the language detection feature when posting scripts.
-```ruby
-DetectLanguage.configure do |config|
-  config.api_key = "" # get a free API key at http://detectlanguage.com/
-end
+# values here can be the same as above
+test:
+  secret_key_base:
+  devise_secret_key:
+  detect_language_api_key:
 ```
-
-**config/initializers/devise_secret.rb**
-```ruby
-Devise.setup do |config|
-  # The secret key used by Devise. Devise uses this key to generate
-  # random tokens. Changing this key will render invalid all existing
-  # confirmation, reset password and unlock tokens in the database.
-  config.secret_key = '' # XXX rake secret here too!
-end
-```
-**config/initializers/omniauth.rb**
 
 This is only necessary for external sign-in providers. This is a sample that includes only BrowserID.
 ```ruby

@@ -4,7 +4,7 @@ Currently, there is no extract of the data (users, scripts) from greasyfork.org 
 
 ## Prerequisites
 
-* [Ruby](https://www.ruby-lang.org/en/) - 2.1.3 (suggested to be installed within [rvm](https://rvm.io/) - 1.25.18)
+* [Ruby](https://www.ruby-lang.org/en/) - 2.2.1 (suggested to be installed within [rvm](https://rvm.io/) - 1.26.10)
 * [MySQL](http://www.mysql.com/), including development packages (libmysqlclient-dev) - 5.6.16
 * [Sphinx](http://sphinxsearch.com/) - 2.2.7
 * Java - only needed to run precompilation of static files

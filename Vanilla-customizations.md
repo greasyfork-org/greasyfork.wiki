@@ -33,3 +33,5 @@ Greasy Fork uses [Vanilla](http://vanillaforums.org/) as its forum. While Vanill
 **plugins/FileUpload/js/fileupload.js** - fix deleting of attachments - https://github.com/vanilla/addons/pull/139
 
 **application/vanilla/models/class.categorymodel.php** - translatable category name and description - https://github.com/vanilla/vanilla/pull/2244
+
+**applications/dashboard/models/class.usermodel.php** - fix AllIPAddresses error - https://github.com/vanilla/vanilla/pull/2493/files

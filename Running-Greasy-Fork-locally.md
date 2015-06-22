@@ -1,7 +1,5 @@
 Greasy Fork is a Ruby on Rails site running on Passenger/nginx. This describes one way to run it locally; alternate ways with alternate software (Apache instead of nginx, PosgreSQL instead of MySQL) probably work. Where version numbers are provided, this indicates the versions in use by greasyfork.org, which are likely not hard requirements.
 
-Currently, there is no extract of the data (users, scripts) from greasyfork.org available - you'll end up with a blank site.
-
 ## Prerequisites
 
 * [Ruby](https://www.ruby-lang.org/en/) - 2.2.1 (suggested to be installed within [rvm](https://rvm.io/) - 1.26.10)
@@ -35,7 +33,9 @@ CREATE SCHEMA greasyforktest;
 GRANT ALL ON greasyforktest.* TO 'yourmysqlusername'@'localhost';
 ```
 
-Now run `mysql -uyourmysqlusername -p greasyfork < db/structure.sql`.
+Now run `mysql -uyourmysqlusername -p greasyfork < db/structure.sql`. This gives you a blank site.
+
+To get some real data in there, download [the public data dump](https://greasyfork.org/data/), then import it: `gunzip -c dbdump.sql.gz | mysql -uyourmysqlusername -p greasyfork`.
 
 ## Secret files
 

@@ -56,3 +56,7 @@ Shortcuts are listed when clicking on the gear in the editor view, but the most 
 ### How does reviewing translations work?
 
 If you are the first translator for a language, you are able to review translations. All translations, reviewed or not, are included on Greasy Fork. Because reviewing a translation makes it so that other users cannot change the translation, we ask that you not review them. If someone has a reviewed a translation you would like to change, contact a Team Manager to unreview it..
+
+### Can't save a string with a numeric parameter in plural form?
+
+In the translation box click each of `one`, `few`, `many`, `other` and specify a correct translation for the selected quantity (see [declension](https://wikipedia.org/wiki/Declension#Declension_in_specific_languages)). Then the Save button will be enabled.

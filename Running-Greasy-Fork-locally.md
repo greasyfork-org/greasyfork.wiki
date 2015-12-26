@@ -95,7 +95,7 @@ OmniAuth.config.on_failure = Proc.new { |env|
 ```
 
 ## Forum
-Greasy Fork runs [Vanilla](http://vanillaforums.org/) 2.1 as its forum software. Setting this up is optional to running the rest of the site. Without it, there will be no feedback possible on scripts. If you choose to install Vanilla, configure it to use the "greasyfork" schema. The tables will already be there from running db/structure.sql.
+Greasy Fork runs [Vanilla](http://vanillaforums.org/) 2.2 as its forum software. Setting this up is optional to running the rest of the site. Without it, there will be no feedback possible on scripts. If you choose to install Vanilla, configure it to use the "greasyfork" schema. The tables will already be there from running db/structure.sql. You will also need to apply [some patches](https://github.com/JasonBarnabe/greasyfork/wiki/Vanilla-customizations).
 
 
 ## Fire it up

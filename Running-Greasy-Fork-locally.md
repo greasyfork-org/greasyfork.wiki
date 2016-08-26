@@ -35,7 +35,7 @@ GRANT ALL ON greasyforktest.* TO 'yourmysqlusername'@'localhost';
 
 Now run `mysql -uyourmysqlusername -p greasyfork < db/structure.sql`. This gives you a blank site.
 
-To get some real data in there, download [the public data dump](https://greasyfork.org/data/), then import it: `gunzip -c dbdump.sql.gz | mysql -uyourmysqlusername -p greasyfork`.
+To get some real data in there, download [the public data dump](https://greasyfork.org/data/), then import it: `gunzip -c db.sql.gz | mysql -uyourmysqlusername -p greasyfork`.
 
 ## Secret files
 
@@ -99,7 +99,7 @@ Greasy Fork runs [Vanilla](http://vanillaforums.org/) 2.2 as its forum software.
 
 
 ## Fire it up
-* `rake ts:config` - configure Sphinx
+* `rake ts:configure` - configure Sphinx
 * `rake ts:start` - start Sphinx
 * `bin/delayed_job` - start delayed_job
 * `sudo /opt/nginx/sbin/nginx` - start nginx

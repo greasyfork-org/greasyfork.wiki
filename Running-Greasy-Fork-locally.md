@@ -101,7 +101,7 @@ Greasy Fork runs [Vanilla](http://vanillaforums.org/) 2.2 as its forum software.
 ## Fire it up
 * `rake ts:configure` - configure Sphinx
 * `rake ts:start` - start Sphinx
-* `bin/delayed_job` - start delayed_job
+* `bin/delayed_job start` - start delayed_job
 * `sudo /opt/nginx/sbin/nginx` - start nginx
 
 

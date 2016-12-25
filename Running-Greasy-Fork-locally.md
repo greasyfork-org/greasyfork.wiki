@@ -1,11 +1,11 @@
-Greasy Fork is a Ruby on Rails site running on Passenger/nginx. This describes one way to run it locally; alternate ways with alternate software (Apache instead of nginx, PosgreSQL instead of MySQL) probably work. Where version numbers are provided, this indicates the versions in use by greasyfork.org, which are likely not hard requirements.
+Greasy Fork is a Ruby on Rails site running on Passenger/nginx. This method will first describe how to only deploy the Rails portion of the code using the built-in Rails web server. To run with PHP (for the forum), you will need to install Passenger/nginx, which is more difficult.
+
 
 ## Prerequisites
 
-* [Ruby](https://www.ruby-lang.org/en/) - 2.2.1 (suggested to be installed within [rvm](https://rvm.io/) - 1.26.10)
+* [Ruby](https://www.ruby-lang.org/) - 2.3.3 (suggested to be installed within [rvm](https://rvm.io/) - 1.26.10)
 * [MySQL](http://www.mysql.com/), including development packages (libmysqlclient-dev) - 5.6.16
-* [Sphinx](http://sphinxsearch.com/) - 2.2.7
-* Java - only needed to run precompilation of static files
+* [Sphinx](http://sphinxsearch.com/) - 2.2.11
 
 
 ## Pull the code
@@ -18,8 +18,6 @@ The [regular GitHub way](https://help.github.com/articles/fetching-a-remote).
 From the Greasy Fork directory:
 * Install bundler - `gem install bundler`
 * Install required gems - `bundle install`
-* Install passenger - `gem install passenger`
-* Run `passenger-install-nginx-module` and do what it says
 
 
 ## MySQL setup
@@ -78,32 +76,89 @@ test:
   detect_language_api_key:
 ```
 
-This is only necessary for external sign-in providers. This is a sample that includes only BrowserID.
-```ruby
-require 'omniauth'
-
-Rails.application.config.middleware.use OmniAuth::Builder do
-        # failure_path: https://github.com/intridea/omniauth-browserid/issues/2#issuecomment-16500464
-        provider :browser_id, :failure_path => '/auth/failure2'
-end
-Rails.application.config.available_auths = {
-        'browser_id' => 'Persona'
-}
-OmniAuth.config.on_failure = Proc.new { |env|
-  OmniAuth::FailureEndpoint.new(env).redirect_to_failure
-}
-```
-
-## Forum
-Greasy Fork runs [Vanilla](http://vanillaforums.org/) 2.2 as its forum software. Setting this up is optional to running the rest of the site. Without it, there will be no feedback possible on scripts. If you choose to install Vanilla, configure it to use the "greasyfork" schema. The tables will already be there from running db/structure.sql. You will also need to apply [some patches](https://github.com/JasonBarnabe/greasyfork/wiki/Vanilla-customizations).
-
 
 ## Fire it up
 * `rake ts:configure` - configure Sphinx
 * `rake ts:start` - start Sphinx
 * `bin/delayed_job start` - start delayed_job
+* `rails server` - start the web server
+* Go to `http://localhost:3000/`
+
+
+## Forum installation
+
+To enable the forum, you need a web server that supports PHP. Greasy Fork uses Passenger, which comes with nginx, which supports PHP. Fair warning, this gets a lot more involved than the stuff above, and there's probably some steps missing.
+
+* Install passenger - `gem install passenger`
+* Run `passenger-install-nginx-module` and do what it says
+* Download [Vanilla](http://vanillaforums.org/).
+* Install [php-fpm](https://php-fpm.org/)
+* Configure nginx. Put this in the `server` block:
+```
+# Add trailing slash to paths like /forum and /en/forum
+rewrite ^(/[a-z][a-z](\-[A-Z][A-Z])?)?/forum$ $request_uri/ permanent;
+
+# Rewrite locale path segment to be a request parameter
+location ~ ^(?:/([a-z][a-z](?:\-[A-Z][A-Z])?))/forum/ {
+ set $args $args&locale=$1;
+ rewrite ^(?:/[a-z][a-z](?:\-[A-Z][A-Z])?)/forum/(.*) /forum/$1 last;
+}
+
+location /forum/ {
+  index index.php;
+  try_files $uri $uri/ @forum;
+  passenger_enabled off;
+
+  # Stop things from executing in the uploads directory
+  location ~* ^/uploads/.*.(html|htm|shtml|php)$ {
+    types { }
+    default_type text/plain;
+  }
+
+  location ~ /forum/\. { access_log off; log_not_found off; deny all; }
+  location ~ ~$ { access_log off; log_not_found off; deny all; }
+  location ^~ /forum/conf/ { internal; }
+
+  location ~ /forum/.*\.php {
+    include fastcgi.conf;
+    try_files $uri =404; # This is not needed if you have cgi.fix_pathinfo = 0$
+    # include locale as path segment
+    fastcgi_param PHP_VALUE "auto_prepend_file=$document_root/forum/plugins/LanguageByPath/prepend.php";
+    fastcgi_pass 127.0.0.1:9000;
+  }
+
+}
+
+location @forum {
+  autoindex off;
+  passenger_enabled off;
+  rewrite ^/forum(.+)$ /forum/index.php?p=$1 last;
+}
+location ~ /forum/.*\.php {
+  include fastcgi.conf;
+  passenger_enabled off;
+  try_files $uri =404; # This is not needed if you have cgi.fix_pathinfo = 0$
+  fastcgi_pass 127.0.0.1:9000;
+}
+```
+* Apply [some patches](https://github.com/JasonBarnabe/greasyfork/wiki/Vanilla-customizations) to the forum.
+* Install the following plugins from [Vanilla](https://open.vanillaforums.com/addons):
+** All Viewed
+** Choose Your Own Format
+** DiscussionAbout
+** Extra Discussion Data
+** FileUpload
+** Flagging
+** Language By Path
+** Quotes
+** Recent Discussion Filter
+** Syntax Prettifier
+** User Agent
+** Vanilla jsConnect
 * `sudo /opt/nginx/sbin/nginx` - start nginx
+* Go to `http://localhost/forum`
 
 
 ## Need help?
+
 This was written from memory and likely has errors and omissions. Please file a ticket or [ask in the forum](https://greasyfork.org/forum/) for help.

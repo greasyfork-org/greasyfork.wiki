@@ -141,6 +141,7 @@ location ~ /forum/.*\.php {
   fastcgi_pass 127.0.0.1:9000;
 }
 ```
+* Create a symlink from public/forum in the Rails app to the root directory of the Vanilla install.
 * Apply [some patches](https://github.com/JasonBarnabe/greasyfork/wiki/Vanilla-customizations) to the forum.
 * Install the following plugins from [Vanilla](https://open.vanillaforums.com/addons):
 ** All Viewed

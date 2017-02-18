@@ -141,21 +141,24 @@ location ~ /forum/.*\.php {
   fastcgi_pass 127.0.0.1:9000;
 }
 ```
-* Create a symlink from public/forum in the Rails app to the root directory of the Vanilla install.
+* Create a symlinks:
+ * From public/forum in the Rails app to the root directory of the Vanilla install.
+ * From plugins/greasyfork in the Vanilla install to misc/greasyfork-plugin in the Vanilla install.
+ * From themes/greasyfork in the Vanilla install to misc/greasyfork-theme in the Vanilla install.
 * Apply [some patches](https://github.com/JasonBarnabe/greasyfork/wiki/Vanilla-customizations) to the forum.
 * Install the following plugins from [Vanilla](https://open.vanillaforums.com/addons):
-** All Viewed
-** Choose Your Own Format
-** DiscussionAbout
-** Extra Discussion Data
-** FileUpload
-** Flagging
-** Language By Path
-** Quotes
-** Recent Discussion Filter
-** Syntax Prettifier
-** User Agent
-** Vanilla jsConnect
+ * All Viewed
+ * Choose Your Own Format
+ * DiscussionAbout
+ * Extra Discussion Data
+ * FileUpload
+ * Flagging
+ * Language By Path
+ * Quotes
+ * Recent Discussion Filter
+ * Syntax Prettifier
+ * User Agent
+ * Vanilla jsConnect
 * `sudo /opt/nginx/sbin/nginx` - start nginx
 * Go to `http://localhost/forum`
 

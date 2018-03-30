@@ -3,7 +3,7 @@ Greasy Fork is a Ruby on Rails site running on Passenger/nginx. This method will
 
 ## Prerequisites
 
-* [Ruby](https://www.ruby-lang.org/) - 2.3.3 (suggested to be installed within [rvm](https://rvm.io/) - 1.26.10)
+* [Ruby](https://www.ruby-lang.org/) - 2.5.1
 * [MySQL](http://www.mysql.com/), including development packages (libmysqlclient-dev) - 5.6.16
 * [Sphinx](http://sphinxsearch.com/) - 2.2.11
 

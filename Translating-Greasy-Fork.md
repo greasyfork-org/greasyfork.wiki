@@ -11,18 +11,18 @@ To help translate Greasy Fork, you need to create an account on Transifex. Visit
 
 ## Become part of the project
 After registering, you can join the Greasy Fork project from its [project page](https://www.transifex.com/projects/p/greasy-fork/). To receive email updates, for example when a file has changed, click `Watch project` in the header.
-![Watch project button](https://cloud.githubusercontent.com/assets/5681598/6554911/bfe96502-c660-11e4-9a21-a8c164c0e9a4.png)
+![Watch project button](http://i39.servimg.com/u/f39/13/05/66/04/watch_10.png)
 
 The next step depends on whether the language you want to translate to has already been set up.
 
 ### The language you want to translate is available
 Click the name of the language you want to translate to see the language information page. To be able to translate a language, you must be part of the team for that language. Click `Join team` in the upper right corner of the table with the translation files and confirm the dialog.
-![Join the team button](https://cloud.githubusercontent.com/assets/5681598/6554868/55ff7320-c660-11e4-9d3f-eb7ef85700dc.png)
+![Join the team button](http://i39.servimg.com/u/f39/13/05/66/04/join_t10.png)
 Your request must be confirmed by a team coordinator before you can start translating.
 
 ### The language you want to translate is not available
 Click `Request language`, then select your language. When selecting for a language, keep in mind that all language names are in English and searching for language codes like `en` doesn't work. After selecting a language, click `Submit` and wait for a team manager to confirm your request. Once you are confirmed, you can start translating.
-![Request language button](https://cloud.githubusercontent.com/assets/5681598/6554894/a36580c8-c660-11e4-94a2-f7644a2ae1fd.png)
+![Request language button](http://i39.servimg.com/u/f39/13/05/66/04/reques10.png)
 
 ## Translate
 A short introduction on the translator can be found in the [Transifex support portal](http://support.transifex.com/customer/portal/articles/972120-introduction-to-the-web-editor).
@@ -56,7 +56,3 @@ Shortcuts are listed when clicking on the gear in the editor view, but the most 
 ### How does reviewing translations work?
 
 If you are the first translator for a language, you are able to review translations. All translations, reviewed or not, are included on Greasy Fork. Because reviewing a translation makes it so that other users cannot change the translation, we ask that you not review them. If someone has a reviewed a translation you would like to change, contact a Team Manager to unreview it..
-
-### Can't save a string with a numeric parameter in plural form?
-
-In the translation box click each of `one`, `few`, `many`, `other` and specify a correct translation for the selected quantity (see [declension](https://wikipedia.org/wiki/Declension#Declension_in_specific_languages)). Then the Save button will be enabled.

@@ -38,6 +38,7 @@ Greasy Fork uses libraries for certain things that have their own translation pr
 * [rails-i18n](https://github.com/svenfuchs/rails-i18n) - general translations for the framework Greasy Fork runs on
 * [devise-i18n](https://github.com/tigrish/devise-i18n) - translations for things dealing with users (login, registration, etc.)
 * [will-paginate-i18n](https://github.com/tigrish/will-paginate-i18n) - translations for pagination (1/2/3/next/previous links)
+* [recaptcha](https://github.com/ambethia/recaptcha) - translations for recaptcha failures.
 
 ## FAQ
 ### How do I translate more than one language?

@@ -3,9 +3,9 @@ Greasy Fork is a Ruby on Rails site running on Passenger/nginx. This method will
 
 ## Prerequisites
 
-* [Ruby](https://www.ruby-lang.org/) - 2.5.1
-* [MySQL](http://www.mysql.com/), including development packages (libmysqlclient-dev) - 5.6.16
-* [Sphinx](http://sphinxsearch.com/) - 2.2.11
+* [Ruby](https://www.ruby-lang.org/) - 2.7.2
+* [MariaDB](https://mariadb.org/), including development packages - 10.3.23
+* [Sphinx](http://sphinxsearch.com/) - 3.2.1
 
 
 ## Pull the code
@@ -20,9 +20,9 @@ From the Greasy Fork directory:
 * Install required gems - `bundle install`
 
 
-## MySQL setup
+## MariaDB setup
 
-Start MySQL, log in as root, and run:
+Start MariaDB log in as root, and run:
 ```sql
 CREATE USER 'yourmysqlusername'@'localhost' IDENTIFIED BY 'yourmysqluserpassword';
 CREATE SCHEMA greasyfork;

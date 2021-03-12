@@ -81,7 +81,6 @@ test:
 * `rake ts:configure` - configure Sphinx
 * `indexer -c config/development.sphinx.conf --all` - build sphinx index
 * `rake ts:start` - start Sphinx
-* `bin/delayed_job start` - start delayed_job
 * `rails server` - start the web server
 * Go to `http://localhost:3000/`
 

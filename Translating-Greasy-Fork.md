@@ -7,7 +7,7 @@ This is the current status of translations:
 ![](http://www.transifex.net/projects/p/greasy-fork/resource/enyml-19/chart/image_png)
 
 ## Sign up
-To help translate Greasy Fork, you need to create an account on Transifex. Visit the [registration page](https://www.transifex.com/signup/contributor/) and follow the steps there to register.
+To help translate Greasy Fork, you need to create an account on Transifex. Visit the [registration page](https://www.transifex.com/signup/open-source/) and follow the steps there to register.
 
 ## Become part of the project
 After registering, you can join the Greasy Fork project from its [project page](https://www.transifex.com/projects/p/greasy-fork/). To receive email updates, for example when a file has changed, click `Watch project` in the header.

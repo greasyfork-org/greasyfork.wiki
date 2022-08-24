@@ -9,8 +9,13 @@ This is the current status of translations:
 ## Sign up
 To help translate Greasy Fork, you need to create an account on Transifex. Visit the [registration page](https://www.transifex.com/signup/open-source/) and follow the steps there to register.
 
+## Transifex documentation
+The below text needs a bit of an update but still contains useful info.
+For complimentary info, Transifex' own user intro is a good starting point.
+[Getting Started as a Translator](https://docs.transifex.com/getting-started-1/translators)
+
 ## Become part of the project
-After registering, you can join the Greasy Fork project from its [project page](https://www.transifex.com/projects/p/greasy-fork/). To receive email updates, for example when a file has changed, click `Watch project` in the header.
+After registering, you can join the Greasy Fork project from its [project page](https://www.transifex.com/greasy-fork/greasy-fork/). To receive email updates, for example when a file has changed, click the eye-icon (`Watch project`) in the header.
 ![Watch project button](https://cloud.githubusercontent.com/assets/5681598/6554911/bfe96502-c660-11e4-9a21-a8c164c0e9a4.png)
 
 The next step depends on whether the language you want to translate to has already been set up.
@@ -25,10 +30,10 @@ Click `Request language`, then select your language. When selecting for a langua
 ![Request language button](https://cloud.githubusercontent.com/assets/5681598/6554894/a36580c8-c660-11e4-94a2-f7644a2ae1fd.png)
 
 ## Translate
-A short introduction on the translator can be found in the [Transifex support portal](http://support.transifex.com/customer/portal/articles/972120-introduction-to-the-web-editor).
+A short introduction on the translator can be found in the [Transifex support portal](https://docs.transifex.com/translation/translating-with-the-web-editor).
 
 ## Glossary
-The [glossary](https://www.transifex.com/projects/p/greasy-fork/glossary) of the project is for phrases or words that have different translations in a language. Add those words to the glossary to keep the translation on Greasy Fork consistent. All words with a glossary entry are highlighted in the original language and the translation is provided to you.
+The [glossary](https://www.transifex.com/greasy-fork/glossary/) of the project is for phrases or words that have different translations in a language. Add those words to the glossary to keep the translation on Greasy Fork consistent. All words with a glossary entry are highlighted in the original language and the translation is provided to you.
 
 ## Making the changes on Greasy Fork
 Translations should be made live on Greasy Fork within a few days. New translations must reach a minimum level before being put live. If your changes aren't being made live, file a GitHub issue or e-mail jason.barnabe@gmail.com.

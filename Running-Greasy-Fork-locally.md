@@ -3,9 +3,9 @@ Greasy Fork is a Ruby on Rails site running on Passenger/nginx. This method will
 
 ## Prerequisites
 
-* [Ruby](https://www.ruby-lang.org/) - 2.7.2
-* [MariaDB](https://mariadb.org/), including development packages - 10.3.23
-* [Sphinx](http://sphinxsearch.com/) - 3.2.1
+* [Ruby](https://www.ruby-lang.org/) - 3.2.2
+* [MariaDB](https://mariadb.org/), including development packages - 10.6.12
+* [Sphinx](http://sphinxsearch.com/) - 3.3.1
 
 
 ## Pull the code
@@ -32,8 +32,6 @@ GRANT ALL ON greasyforktest.* TO 'yourmysqlusername'@'localhost';
 ```
 
 Now run `mysql -uyourmysqlusername -p greasyfork < db/structure.sql`. This gives you a blank site.
-
-To get some real data in there, download [the public data dump](https://greasyfork.org/data/), then import it: `gunzip -c db.sql.gz | mysql -uyourmysqlusername -p greasyfork`.
 
 ## Secret files
 
@@ -87,4 +85,4 @@ test:
 
 ## Need help?
 
-This was written from memory and likely has errors and omissions. Please file a ticket or [ask in the forum](https://greasyfork.org/forum/) for help.
+This was written from memory and likely has errors and omissions. Please file a ticket or [ask in the forum](https://greasyfork.org/discussions/) for help.

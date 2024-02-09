@@ -11,7 +11,7 @@ For complimentary info, Transifex' own user intro is a good starting point.
 [Getting Started as a Translator](https://docs.transifex.com/getting-started-1/translators)
 
 ## Become part of the project
-After registering, you can join the Greasy Fork project from its [project page](https://app.transifex.com/greasy-fork/greasy-fork/dashboard/). To receive email updates, for example when a file has changed, click the eye-icon (`Watch project`) in the header.
+After registering, you can join the Greasy Fork project from its [project page](https://explore.transifex.com/greasy-fork/greasy-fork/). To receive email updates, for example when a file has changed, click the eye-icon (`Watch project`) in the header.
 ![Watch project button](https://cloud.githubusercontent.com/assets/5681598/6554911/bfe96502-c660-11e4-9a21-a8c164c0e9a4.png)
 
 The next step depends on whether the language you want to translate to has already been set up.

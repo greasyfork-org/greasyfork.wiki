@@ -1,1 +1,0 @@
-https://github.com/JasonBarnabe/greasyfork.wiki.git

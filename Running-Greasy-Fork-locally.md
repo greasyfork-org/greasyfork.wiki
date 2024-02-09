@@ -1,10 +1,10 @@
-Greasy Fork is a Ruby on Rails site running on Passenger/nginx. This method will first describe how to only deploy the Rails portion of the code using the built-in Rails web server. To run with PHP (for the forum), you will need to install Passenger/nginx, which is more difficult.
+Greasy Fork is a Ruby on Rails site running on puma/nginx. This method will first describe how to only deploy the Rails portion of the code using the built-in Rails web server.
 
 
 ## Prerequisites
 
-* [Ruby](https://www.ruby-lang.org/) - 3.2.2
-* [MariaDB](https://mariadb.org/), including development packages - 10.6.12
+* [Ruby](https://www.ruby-lang.org/) - 3.3.0
+* [MariaDB](https://mariadb.org/), including development packages - 10.6.16
 * [Sphinx](http://sphinxsearch.com/) - 3.3.1
 
 
@@ -59,21 +59,6 @@ test:
   encoding: utf8mb4
   collation: utf8mb4_unicode_ci
 ```
-
-**config/secrets.yml**
-```yml
-development:
-  secret_key_base:  # run rake secret
-  devise_secret_key: # also rake secret, but different value than above
-  detect_language_api_key:  # optional, for language detection on script update. get a free API key at http://detectlanguage.com/
-
-# values here can be the same as above
-test:
-  secret_key_base:
-  devise_secret_key:
-  detect_language_api_key:
-```
-
 
 ## Fire it up
 * `rake ts:configure` - configure Sphinx

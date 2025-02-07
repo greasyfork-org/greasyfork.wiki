@@ -51,10 +51,10 @@ An overview on the roles and their permissions can be found in the [Transifex He
 
 ### Does the translation editor have keyboard shortcuts?
 Shortcuts are listed when clicking on tree-dots, then `Keyboard Shortcuts` in the editor view, but the most important are:
-* <kbd>TAB</kbd> or <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>&#8595;</kbd> - Save translation and go to next string
-* <kbd>Shift</kbd> + <kbd>TAB</kbd> or <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>&#8593;</kbd> - Save translation and select the previous string
-* <kbd>Ctrl</kbd> + <kbd>&#8595;</kbd> or <kbd>Alt</kbd> + <kbd>&#8595;</kbd> - Select the next string (without saving)
-* <kbd>Ctrl</kbd> + <kbd>&#8593;</kbd> or <kbd>Alt</kbd> + <kbd>&#8593;</kbd> - Select the previous string (without saving)
+* <kbd>TAB</kbd> or <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>↓</kbd> - Save translation and go to next string
+* <kbd>Shift</kbd> + <kbd>TAB</kbd> or <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>↑</kbd> - Save translation and select the previous string
+* <kbd>Ctrl</kbd> + <kbd>↓</kbd> or <kbd>Alt</kbd> + <kbd>↓</kbd> - Select the next string (without saving)
+* <kbd>Ctrl</kbd> + <kbd>↑</kbd> or <kbd>Alt</kbd> + <kbd>↑</kbd> - Select the previous string (without saving)
 
 ### How does reviewing translations work?
 

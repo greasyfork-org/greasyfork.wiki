@@ -1,4 +1,5 @@
-[![en-US](https://raw.githubusercontent.com/JustArchiNET/ArchiSteamFarm/refs/heads/main/resources/flags/en-US.png)](https://github.com/greasyfork-org/greasyfork/wiki/Home) 
+| [![en-US](https://raw.githubusercontent.com/JustArchiNET/ArchiSteamFarm/refs/heads/main/resources/flags/en-US.png)](https://github.com/greasyfork-org/greasyfork/wiki/Home) |
+| --- |
 
 ***
 

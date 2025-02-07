@@ -6,7 +6,7 @@
 
 * **[⚙️ API](https://github.com/greasyfork-org/greasyfork/wiki/API)**
 * **[🤝 Contributing guidelines](https://github.com/greasyfork-org/greasyfork/wiki/Contributing-code)**
-* **[🏭 Running](https://github.com/greasyfork-org/greasyfork/wiki/Running-Greasy-Fork-locally)**
+* **[🏭 Running Greasy Fork](https://github.com/greasyfork-org/greasyfork/wiki/Running-Greasy-Fork-locally)**
 
 
 ## 🧙 Translators

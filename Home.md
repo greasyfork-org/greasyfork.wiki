@@ -1,1 +1,1 @@
-# This the free wiki of the Greasy Fork.
+# The free wiki of the Greasy Fork.

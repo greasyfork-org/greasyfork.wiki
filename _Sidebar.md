@@ -1,1 +1,0 @@
-Greasy Fork itself is built by [these people](https://github.com/greasyfork-org/greasyfork/graphs/contributors) with the help of all those who report bugs and suggest improvements.

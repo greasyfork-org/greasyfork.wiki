@@ -3,9 +3,9 @@ Greasy Fork is a Ruby on Rails site running on puma/nginx. This method will firs
 
 ## Prerequisites
 
-* [Ruby](https://www.ruby-lang.org/) - 3.3.0
-* [MariaDB](https://mariadb.org/), including development packages - 10.6.16
-* [Sphinx](http://sphinxsearch.com/) - 3.3.1
+* [Ruby](https://www.ruby-lang.org/) - see `Gemfile` for the current version.
+* [MariaDB](https://mariadb.org/), including development packages - 10.11.14 (though the specific version probably doesn't matter)
+* [Elasticsearch](https://www.elastic.co/elasticsearch) - 8.x
 
 
 ## Pull the code
@@ -41,31 +41,28 @@ Files with passwords and such.
 ```yml
 development:
   adapter: mysql2
-  database: greasyfork
-  username: yourmysqlusername
-  password: yourmysqlpassword
-  host: 127.0.0.1
-  port: '3306'
+  host: localhost
+  username: greasyfork
+  password: password
   encoding: utf8mb4
-  collation: utf8mb4_unicode_ci
+  database: greasyfork
 
 test:
   adapter: mysql2
-  database: greasyforktest
-  username: yourmysqlusername
-  password: yourmysqlpassword
-  host: 127.0.0.1
-  port: '3306'
+  host: localhost
+  username: greasyforktest
+  password: password
   encoding: utf8mb4
-  collation: utf8mb4_unicode_ci
+  database: greasyforktest
 ```
 
 ## Fire it up
-* `rake ts:configure` - configure Sphinx
-* `indexer -c config/development.sphinx.conf --all` - build sphinx index
-* `rake ts:start` - start Sphinx
 * `rails server` - start the web server
 * Go to `http://localhost:3000/`
+
+## Testing
+
+`rails test:all`
 
 
 ## Need help?

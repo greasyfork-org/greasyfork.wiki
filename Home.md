@@ -1,4 +1,4 @@
-# Greasy Fork Wiki
+Documentation for contributors, translators, and developers integrating with Greasy Fork.
 
 - [Running Greasy Fork locally](Running-Greasy-Fork-locally)
 - [Contributing code](Contributing-code)

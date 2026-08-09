@@ -1,5 +1,3 @@
-# API
-
 Greasy Fork provides a read-only API for integrations.
 
 Examples:
